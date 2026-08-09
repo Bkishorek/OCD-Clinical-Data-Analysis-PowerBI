@@ -1,6 +1,6 @@
-# 🧠 OCD Patient Clinical & Demographic Analysis
+OCD Patient Clinical & Demographic Analysis
 
-## 📌 Project Overview
+Project Overview
 
 This project analyzes clinical and demographic characteristics of patients diagnosed with **Obsessive-Compulsive Disorder (OCD)** using an interactive **Power BI dashboard**.
 
@@ -10,7 +10,7 @@ The objective is to transform patient-level healthcare data into an interactive 
 
 ---
 
-## 🎯 Objectives
+Objectives
 
 - Analyze the demographic characteristics of OCD patients.
 - Understand the distribution of patients across age groups and ethnicities.
@@ -25,7 +25,7 @@ The objective is to transform patient-level healthcare data into an interactive 
 
 ---
 
-# 📊 Dataset Overview
+Dataset Overview
 
 The dashboard contains clinical and demographic information for:
 
@@ -48,35 +48,19 @@ Key variables represented in the dashboard include:
 - Obsession Type
 - Compulsion Type
 
----
 
-# 🛠️ Tools & Technologies
+Key Insights
 
-### Power BI
-- Power Query
-- Data Transformation
-- Data Modeling
-- DAX
-- KPI Cards
-- Slicers
-- Bar Charts
-- Pie Charts
-- Treemap
-- Area/Line Charts
-- Interactive Dashboard Design
+- Analyzed **1,500 OCD patients** with an average age of **47 years** and an average symptom duration of **122 months**, indicating a long-term symptom history within the analyzed patient population.
+- The average **Y-BOCS obsession score was 20.0**, while the average **compulsion score was 19.6**, showing closely comparable severity levels between obsession and compulsion components.
+- Medication use was relatively evenly distributed, with **Benzodiazepines accounting for 25.6%**, followed by **None (25.0%)**, **SNRI (24.7%)**, and **SSRI (24.6%)**, indicating no single medication category dominated the dataset.
+- OCD severity showed a **declining trend with increasing symptom duration**, while among the displayed compulsion types, **Praying and Ordering had the highest Y-BOCS scores (41)**, followed by Counting (40), Washing (39), and Checking (38).
 
-### Healthcare Analytics
-- Clinical Data Analysis
-- Demographic Analysis
-- Patient Segmentation
-- Severity Analysis
-- Treatment Distribution Analysis
 
----
 
-# 🔄 Project Workflow
 
-```text
+Project Workflow
+
 Raw OCD Patient Data
         ↓
 Data Preparation
@@ -92,3 +76,18 @@ Clinical & Demographic Analysis
 Interactive Power BI Dashboard
         ↓
 Healthcare Insights
+
+Tools used
+
+### Power BI
+- Power Query
+- Data Transformation
+- Data Modeling
+- DAX
+- KPI Cards
+- Slicers
+- Bar Charts
+- Pie Charts
+- Treemap
+- Area/Line Charts
+- Interactive Dashboard Design
